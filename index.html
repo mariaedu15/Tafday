@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Gerenciador de Tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- CABEÇALHO -->
+        <header class="cabecalho">
+
+            <div class="marca">
+                <span class="icone">△</span>
+                <h1>TafDay</h1>
+            </div>
+
+            <p>Organize suas tarefas, simplifique seu dia.</p>
+
+        </header>
+
+        <!-- PAINEL DE ESTATÍSTICAS -->
+        <section class="estatisticas">
+
+            <div class="card-estatistica">
+                <span>Total de tarefas</span>
+                <strong id="totalTarefas">0</strong>
+            </div>
+
+            <div class="card-estatistica">
+                <span>Pendentes</span>
+                <strong id="tarefasPendentes">0</strong>
+            </div>
+
+            <div class="card-estatistica">
+                <span>Concluídas</span>
+                <strong id="tarefasConcluidas">0</strong>
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR TAREFAS -->
+        <section class="secao-tarefas">
+
+            <div class="titulo-secao">
+                <h2>Minhas tarefas</h2>
+                <p>O que você precisa realizar hoje?</p>
+            </div>
+
+           <div class="entrada">
+
+    <input
+        type="text"
+        id="campoTarefa"
+        placeholder="Digite uma nova tarefa..."
+    >
+
+    <select id="prioridadeTarefa">
+        <option value="baixa">Prioridade baixa</option>
+        <option value="media" selected>Prioridade média</option>
+        <option value="alta">Prioridade alta</option>
+    </select>
+
+    <input
+        type="date"
+        id="dataTarefa"
+        title="Data de entrega"
+    >
+
+    <button id="botaoAdicionar">
+        + Adicionar
+    </button>
+
+</div>
+
+            <!-- FILTROS -->
+            <nav class="filtros">
+
+                <button class="filtro ativo" data-filtro="todas">
+                    Todas
+                </button>
+
+                <button class="filtro" data-filtro="pendentes">
+                    Pendentes
+                </button>
+
+                <button class="filtro" data-filtro="concluidas">
+                    Concluídas
+                </button>
+
+            </nav>
+
+            <!-- LISTA DE TAREFAS -->
+            <ul id="listaTarefas"></ul>
+
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer class="rodape">
+            <p>TaskFlow · Organização para o seu dia a dia 💜</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

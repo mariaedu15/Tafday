@@ -1,0 +1,331 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #F8F6FF;
+    color: #302B40;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* ===== CABEÇALHO ===== */
+
+.cabecalho {
+    margin-bottom: 35px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.icone {
+    background: transparent;
+    color: #8065C9;
+    padding: 0;
+    border-radius: 0;
+    font-size: 35px;
+    line-height: 1;
+}
+.cabecalho h1 {
+    font-size: 30px;
+    color: #6650A8;
+}
+
+.cabecalho p {
+    color: #898398;
+    font-size: 15px;
+}
+
+
+/* ===== ESTATÍSTICAS ===== */
+
+.estatisticas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card-estatistica {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(102, 80, 168, 0.06);
+    border: 1px solid #EEE9FA;
+}
+
+.card-estatistica span {
+    display: block;
+    color: #898398;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card-estatistica strong {
+    font-size: 28px;
+    color: #765DC0;
+}
+
+
+/* ===== ÁREA DE TAREFAS ===== */
+
+.secao-tarefas {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(102, 80, 168, 0.06);
+    border: 1px solid #EEE9FA;
+}
+
+.titulo-secao {
+    margin-bottom: 22px;
+}
+
+.titulo-secao h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #403653;
+}
+
+.titulo-secao p {
+    color: #898398;
+    font-size: 14px;
+}
+
+
+/* ===== CAMPO DE ENTRADA ===== */
+
+.entrada {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #E5DFF2;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #9679D9;
+    box-shadow: 0 0 0 3px #F0EBFF;
+}
+select {
+    padding: 14px;
+    border: 1px solid #E5DFF2;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #302B40;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+select:focus {
+    border-color: #9679D9;
+    box-shadow: 0 0 0 3px #F0EBFF;
+}
+button {
+    padding: 13px 20px;
+    background: #8065C9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6D52B5;
+    transform: translateY(-1px);
+}
+
+
+/* ===== FILTROS ===== */
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+.filtro {
+    background: #F3F0FA;
+    color: #776A91;
+    padding: 9px 16px;
+}
+
+.filtro.ativo {
+    background: #8065C9;
+    color: white;
+}
+
+
+/* ===== LISTA DE TAREFAS ===== */
+
+#listaTarefas {
+    list-style: none;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 12px;
+    margin-bottom: 10px;
+    background: #FCFBFF;
+    border: 1px solid #F0EBFA;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+
+li:hover {
+    border-color: #DCD0F5;
+    box-shadow: 0 3px 12px rgba(102, 80, 168, 0.06);
+}
+
+li span {
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+li > span:first-child {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    color: #403653;
+}
+.concluida {
+    text-decoration: line-through;
+    color: #AAA2B8;
+}
+/* ===== INFORMAÇÕES DAS TAREFAS ===== */
+
+.informacoes-tarefa {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.prioridade {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: default;
+}
+
+.prioridade.baixa {
+    background: #E9F6EE;
+    color: #39845A;
+}
+
+.prioridade.media {
+    background: #F2EDFF;
+    color: #8065C9;
+}
+
+.prioridade.alta {
+    background: #FCE9ED;
+    color: #C64F70;
+}
+
+.informacoes-tarefa span:last-child {
+    font-size: 12px;
+    color: #92899F;
+    cursor: default;
+}
+
+.excluir {
+    background: #FCECEF;
+    color: #D65D78;
+    padding: 9px 13px;
+}
+
+.excluir:hover {
+    background: #F7DCE3;
+}
+
+
+/* ===== RODAPÉ ===== */
+
+.rodape {
+    text-align: center;
+    margin-top: 25px;
+    color: #A29AAF;
+    font-size: 13px;
+}
+
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 14px;
+    }
+
+    .estatisticas {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .card-estatistica {
+        padding: 18px;
+    }
+
+    .secao-tarefas {
+        padding: 20px;
+    }
+
+    .entrada {
+        flex-direction: column;
+    }
+
+    .entrada button {
+        width: 100%;
+    }
+
+    .filtros {
+        flex-wrap: wrap;
+    }
+    li {
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.informacoes-tarefa {
+    gap: 7px;
+}
+
+.excluir {
+    padding: 8px 11px;
+}
+
+}
