@@ -14,6 +14,10 @@ Uma aplicação web desenvolvida para ajudar na organização e no gerenciamento
 - Acompanhar estatísticas de tarefas.
 - Salvar dados automaticamente no navegador com LocalStorage.
 
+  ##  Prévia do projeto
+
+![TafDay](tafday.png)
+
 ## Tecnologias utilizadas
 
 - HTML5
